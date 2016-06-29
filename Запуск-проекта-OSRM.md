@@ -1,8 +1,5 @@
 # How to run the tool chain
 
-Instructions for compiling OSRM can be found [here](Building OSRM).
-
-Instructions for compiling and running OSRM on a Amazon EC2 Micro Instance [here](Building and Running OSRM on EC2).
 
 **Getting a city up and running in 4 steps:**
 
