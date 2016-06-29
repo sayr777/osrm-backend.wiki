@@ -11,20 +11,19 @@ Open Source Routing Machine строит кратчайшие маршруты �
  * [[Сборка|Сборка проекта OSRM]]
  * [[Работа|Running-OSRM]]
  * Установка [[в облаке Amazon EC2|Building-and-Running-OSRM-on-EC2]]
- * Развертывание [[using Chef|Deployment-using-Chef]]
- * Конфигурация и использование [[Shared Memory|Configuring-and-using-Shared-Memory]]
- * [[Integrating third party raster data|Integrating third party raster data]]
+ * Конфигурация и использование [[общей памяти|Configuring-and-using-Shared-Memory]]
+ * [[Интеграция растровых данных сторонних производителей|Integrating third party raster data]]
 2. Публичный демо сервер
- * [[Demo server]] and its [[API usage policy|Api-usage-policy]]
+ * [[Политики использования API|Api-usage-policy]]
  * [[Временные затраты на обработку данных|Data-processing-timings]]
 4. Документация
-  * [Profiles](https://github.com/Project-OSRM/osrm-backend/blob/master/docs/profiles.md)
+  * [Профили](https://github.com/Project-OSRM/osrm-backend/blob/master/docs/profiles.md)
   * [HTTP API](https://github.com/Project-OSRM/osrm-backend/blob/master/docs/http.md) of `osrm-routed` 
   * [C++ библиотеки API](https://github.com/Project-OSRM/osrm-backend/blob/master/docs/libosrm.md) of `libosrm`
   * [[Nodejs библиотеки API|node-osrm-api]] of `node-osrm`
-  * Internals
-    * [[Graph representation|Graph-representation]]
-    * [[Quick start to Code|Quick-start-to-Code]]
+  * Структура
+    * [[Представление графов|Graph-representation]]
+    * [[Структура файлов|Quick-start-to-Code]]
 5. Разработка
  * [[Основные принципы|Coding-Standards]]
  * [[Пакеты тестов|Cucumber-Test-Suite]]
