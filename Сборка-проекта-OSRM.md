@@ -10,9 +10,10 @@ cd osrm-backend
 ```
 Если Вы желаете собрать специфичный релиз (необязательно), получите список всех тегов командой  `git tag -l`, а затем просмотрите описание нужного тега с помощью команды `git checkout tags/<tag_name>`.
 
-#### Исходные коды
+#### Установка из исходных кодов
+Исходные коды проекта OSRM расположены [здесь](https://github.com/Project-OSRM/osrm-backend/releases). 
 
-Исходные коды проекта OSRM расположены здесь [releases page](https://github.com/Project-OSRM/osrm-backend/releases). Пример:
+Для загрузки исходных кодов выполните следующие команды:
 ```
 wget https://github.com/Project-OSRM/osrm-backend/archive/vX.Y.Z.tar.gz
 tar -xzf vX.Y.Z.tar.gz
