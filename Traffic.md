@@ -1,6 +1,7 @@
 # Изменение данных о трафике
 
 В версии OSRM `4.9.0` добавлена экспериментальная поддержка динамического трафика (пробковый сервис). Это достигается путем обновления модуля`osrm-contract`  и предоставления дополнительного текстового файла с расширением csv, в котором определяется вес каждого ребра дороги. Вес ребра дороги описывается построчно в следующем формате:
+
 `from_osm_id,to_osm_id,edge_speed_in_km_h`.
 
 где: 
@@ -25,27 +26,25 @@
 ./osrm-contract data.osrm --segment-speed-file updates.csv
 # периодическое обновление updates.csv (каждые 2-5 минут)
 ```
-Since this is too slow for big datasets to get meaningful updates cycles, you
-can do a partial contraction using the `--core` parameter.A core factor drastically increases query times. As a result, the alternative-route search is _slowed down_ immensely.  Note that the `viaroute` service calculates alternative routes *by default*, so you should take care to disable them in each request by appending `&alternative=false` to the query.  If you do not, response times will be very slow.
-.
+Для больших объемов данных  Вы можете назначать частичное сокращение использования с помощью параметра `--core`. Параметр core значительно увеличивает время запроса. Как результат построение альтернативных маршрутов сильно замедляется.  Обратитет внимание что сервис `viaroute` расчитывает альтернативные пути по умолчанию, поэтому следует позаботиться чтобы отключить  их в каждом запросе на добавление `&alternative=false`.  Если Вы это не сделаете, ответ будет очень медленным.
 
 ```
 ./osrm-extract data.osm.pbf -p profile.lua --generate-edge-lookup
 # about x8 speedup wrt to --core 1.0
 ./osrm-contract data.osrm --segment-speed-file updates.csv --core 0.8
-# modify updates.csv
+# первоначальная загрузка updates.csv
 ./osrm-contract data.osrm --segment-speed-file updates.csv --core 0.8
-# Repeat in loop for desired update time
+# периодическое обновление updates.csv (каждые 2-5 минут)
 ```
 
-For even more speedups use the `--level-cache` option:
+Для большего ускорения используйте  `--level-cache` опцию:
 
 ```
 ./osrm-extract data.osm.pbf -p profile.lua --generate-edge-lookup
 # For the first run a core of 1.0 is required
 ./osrm-contract data.osrm --segment-speed-file updates.csv --core 1.0
-# modify updates.csv
+# первоначальная загрузка updates.csv
 ./osrm-contract data.osrm --segment-speed-file updates.csv --core 0.8 --level-cache true
-# Repeat in loop for desired update time
+# периодическое обновление updates.csv (каждые 2-5 минут)
 ```
-A level cache should always be generated with a full hierarchy (core=1.0). After this initial generation, any core factor can be specified.
+Первоначальная загрузка кэша должна ыть выполнена с полной иерархией (core=1.0). После начальной загрузки, иерархию кэша ядра можно менять.
