@@ -32,16 +32,16 @@ CMake имеет несколько необязательных парамет�
 
 `-DCMAKE_BUILD_TYPE=Debug` - компиляция в режиме отладки. Необходимо для разработчиков.
 
-`-DBUILD_TOOLS=1` компиляция любыми дополнительными инструментами. Как правило не требуется.
+`-DBUILD_TOOLS=1` - компиляция любыми дополнительными инструментами. Как правило не требуется.
 
-`-DENABLE_JSON_LOGGING=1` компиляция в режиме расширенной отладки с сообщениями JSON. Необходимо для разработчиков.
+`-DENABLE_JSON_LOGGING=1` - компиляция в режиме расширенной отладки с сообщениями JSON. Необходимо для разработчиков.
 
 ### Особенности установки на дистрибутивы Red Hat Enterprise Linux, Fedora, или CentOS
-Смотри [this](https://github.com/Project-OSRM/osrm-backend/issues/437) вопросы о CentOS/RHEL 6 compiler versions.
+Смотри [эти](https://github.com/Project-OSRM/osrm-backend/issues/437) вопросы о CentOS/RHEL 6 compiler versions.
 
-See [this](https://github.com/Project-OSRM/osrm-backend/issues/1942) issue about Fedora and Lua 5.3.
+Смотри [эти](https://github.com/Project-OSRM/osrm-backend/issues/1942) issue about Fedora and Lua 5.3.
 
-See [this](https://github.com/Project-OSRM/osrm-backend/wiki/Bulding-OSRM-backend-on-CentOS-6) page to install osrm-backend on Centos 6.
+Смотри [эти](https://github.com/Project-OSRM/osrm-backend/wiki/Bulding-OSRM-backend-on-CentOS-6) page to install osrm-backend on Centos 6.
 
 If compiling on Red Hat Enterprise Linux, Fedora, or CentOS then you will need to enable the EPEL repositories in order to satisfy dependencies.
 
