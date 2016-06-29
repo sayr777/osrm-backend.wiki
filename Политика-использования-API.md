@@ -19,9 +19,9 @@ We are in principle happy for [our Demo Server](https://github.com/Project-OSRM/
 
 The server is reachable on host **router.project-osrm.org** and serves HTTP as well as encrypted HTTPS traffic.
 
-# Регистрация Вашего проекта на базе OSRM
+# Регистрация Вашего проекта
 
-Пожалуйста зарегистрируйте Ваш проект на базе OSRM [список проектов](https://github.com/Project-OSRM/osrm-backend/wiki/Websites-and-projects-using-OSRM) .
+Пожалуйста зарегистрируйте Ваш проект на базе OSRM. [Список проектов:](https://github.com/Project-OSRM/osrm-backend/wiki/Websites-and-projects-using-OSRM) .
 
 # Изменения политики
 
