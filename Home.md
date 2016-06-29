@@ -5,7 +5,7 @@ Open Source Routing Machine строит кратчайшие маршруты �
 Сперва ознакомтесь с развернутым [демо сервером](http://map.project-osrm.org/). Для вопросов используйте списки рассылки [mailing list](http://lists.openstreetmap.org/listinfo/osrm-talk).
 
 1. Установка и конфигурация
- * [[Сборка|Сборка проекта OSRM]]
+ * [[Сборка проекта|Сборка проекта OSRM]]
  * [[Запуск проекта|Running-OSRM]]
  * [[Установка в облако Amazon EC2|Building-and-Running-OSRM-on-EC2]]
  * [[Конфигурация и использование общей памяти|Configuring-and-using-Shared-Memory]]
