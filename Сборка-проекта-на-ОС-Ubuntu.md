@@ -1,4 +1,5 @@
 ### Ubuntu 16.04
+Перед установкой проекта установите следующие пакеты:
 
     sudo apt-get install build-essential git cmake pkg-config \
     libbz2-dev libstxxl-dev libstxxl1v5 libxml2-dev \
