@@ -41,7 +41,7 @@ CMake имеет несколько необязательных парамет�
 
 Смотри [эти](https://github.com/Project-OSRM/osrm-backend/issues/1942) требования к ОС Fedora и Lua 5.3.
 
-Смотри [эти](https://github.com/Project-OSRM/osrm-backend/wiki/Bulding-OSRM-backend-on-CentOS-6) эту информацию об особенностях установки osrm-backend на Centos 6.
+Смотри [эту](https://github.com/Project-OSRM/osrm-backend/wiki/Bulding-OSRM-backend-on-CentOS-6) информацию об особенностях установки osrm-backend на ОС Centos 6.
 
 Для установки проекта на ОС Red Hat Enterprise Linux, Fedora или CentOS вы должны подключить EPEL репозитарии, для того чтобы удовлетворить зависимости.
 
@@ -98,12 +98,9 @@ I just managed to build OSRM successfully on Debian Squeeze compiling boost-1.53
 
 
 ### Debian Wheezy
+Перед установкой проекта установите версию  gcc is [4.4.0](https://github.com/Project-OSRM/osrm-backend/releases/tag/v4.4.0)
 
-There have been reports that compilation has worked on debian "Wheezy". 
-
-The last release working on Debian Wheezy without compiling gcc is [4.4.0](https://github.com/Project-OSRM/osrm-backend/releases/tag/v4.4.0)
-
-To compile on Debian you will probably need to install the following dependencies. (Tested on Debian Wheezy)
+Перед установкой проекта установите следующие пакеты. (Протестировано на ОС Debian Wheezy)
 
     sudo apt-get install git libboost-dev gcc g++ make cmake libstxxl-dev \
     libxml2-dev libbz2-dev zlib1g-dev libzip-dev libboost-filesystem-dev \
@@ -112,11 +109,11 @@ To compile on Debian you will probably need to install the following dependencie
     liblua5.1-0-dev libluabind-dev pkg-config libtbb-dev libboost-test-dev \
     libprotobuf-dev libosmpbf-dev
 
-In addition, you need a more recent CMake version (2.8.11+).
+Установите последнюю версию CMake (2.8.11+).
 
-### Debian Jessie
+### ОС Debian Jessie
 
-Use the following command to install the dependencies (git is used to fetch the source):
+Перед устанвокой проект аустановите следующие пакеты:
 
     sudo apt-get install git g++ cmake libboost-dev libboost-filesystem-dev libboost-thread-dev \
     libboost-system-dev libboost-regex-dev libstxxl-dev libxml2-dev libsparsehash-dev libbz2-dev \
@@ -125,9 +122,9 @@ Use the following command to install the dependencies (git is used to fetch the 
     libboost-test-dev libtbb-dev libexpat1-dev
 
 
-###Ubuntu
+### ОС Ubuntu
 
-[[Building on Ubuntu]]
+[[Сборка проекта на ОС Ubuntu]]
 
 
 ### Mac OS X 10.7.1, 10.8.2
