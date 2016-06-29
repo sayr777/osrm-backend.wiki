@@ -1,11 +1,8 @@
 # Добро пожаловать в раздел ЧаВо проекта Open Source Routing Machine (OSRM)
 
-Open Source Routing Machine строит кратчайшие маршруты по графам дорог. Этот продукт был разработан и адаптирован для работы  с картографическими данными из проекта OpenStreetMap.
+Open Source Routing Machine строит кратчайшие маршруты по графам дорог. Этот продукт был разработан и адаптирован для работы  с картографическими данными из проекта OpenStreetMap. [[Описание API сервера приведено здесь|Server-API-v5,-current]].
 
-* Описание [[API сервера|Server-API-v5,-current]].
-
-
-Посмотрите развернутый [демо сервер](http://map.project-osrm.org/). Для вопросов используйте списки рассылки [mailing list](http://lists.openstreetmap.org/listinfo/osrm-talk).
+Сперва ознакомтесь с развернутым [демо сервером](http://map.project-osrm.org/). Для вопросов используйте списки рассылки [mailing list](http://lists.openstreetmap.org/listinfo/osrm-talk).
 
 1. Установка и конфигурация
  * [[Сборка|Сборка проекта OSRM]]
