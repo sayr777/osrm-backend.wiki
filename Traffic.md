@@ -15,15 +15,15 @@
 25296,25295,24
 34491,34494,3
 ```
-Обратите внимание, что важен порядок описания начальной и конечной точек пути. Если если скорость возрастает, то описывается в виде `A,B,new_speed_forward`. Если сокрость падает то в виде `B,A,new_speed_backward`.
+Обратите внимание, что важен порядок описания начальной и конечной точек пути. Если если скорость возрастает, то описывается в виде `A,B,new_speed_forward`. Если скорость падает то в виде `B,A,new_speed_backward`.
 
 Чтобы обновить информацию о трафике выполните следующие команды: 
 ```
 ./osrm-extract data.osm.pbf -p profile.lua --generate-edge-lookup
 ./osrm-contract data.osrm --segment-speed-file updates.csv
-# обновление трафика при updates.csv
+# первоначальная загрузка updates.csv
 ./osrm-contract data.osrm --segment-speed-file updates.csv
-# Repeat in loop for desired update time
+# периодическое обновление updates.csv (каждые 2-5 минут)
 ```
 Since this is too slow for big datasets to get meaningful updates cycles, you
 can do a partial contraction using the `--core` parameter.A core factor drastically increases query times. As a result, the alternative-route search is _slowed down_ immensely.  Note that the `viaroute` service calculates alternative routes *by default*, so you should take care to disable them in each request by appending `&alternative=false` to the query.  If you do not, response times will be very slow.
