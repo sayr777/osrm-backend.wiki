@@ -1,9 +1,9 @@
-### User-Contributed Stories
+### Примеры использования
 
-Hardware:
+Аппаратное обеспечение:
 
-|Component|                       |
-|---------|-----------------------|
+|Компоненты|                       |
+|----------|-----------------------|
 |CPU|Dual Socket, 16 Opteron cores|
 |RAM| 160 GB RAM|
 |Disk|shared storage|
@@ -13,23 +13,23 @@ Hardware:
 
 `car.lua`:
 
-|Measurement    |extract|contract|routed|
-|---------------|-------|-------|------|
-|time/hours     |06:06  |07:58  |  /   |
-|peak memory/GB |8      |120    |29    |
+|Параметры      |извлечение|упаковка|установка маршрута|
+|---------------|----------|--------|------------------|
+|time/hours     |06:06     |07:58   |  /               |
+|peak memory/GB |8         |120     |29                |
 
 `cbf-routing-profiles/bike-touring.lua`:
 
-|Measurement    |extract|contract|routed|
-|---------------|-------|-------|------|
-|time/hours     |07:36  |20:35  |  /   |
-|peak memory/GB |8      |146    |40    |
-|stxxl/GB       |150    |150    | /    |
+|Параметры      |извлечение|упаковка|установка маршрута|
+|---------------|----------|--------|------------------|
+|time/hours     |07:36     |20:35   |  /               |
+|peak memory/GB |8         |146     |40                |
+|stxxl/GB       |150       |150     | /                |
 
 `bicycle.lua`
 
-|Measurement    |extract|contract|routed|
-|---------------|-------|-------|------|
-|time/hours     |07:56  |13:57  |  /   |
-|peak memory/GB |8      |138    |43    |
+|Параметры      |извлечение|упаковка|установка маршрута|
+|---------------|----------|--------|------------------|
+|time/hours     |07:56     |13:57   |  /               |
+|peak memory/GB |8         |138     |43                |
 
