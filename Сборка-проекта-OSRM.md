@@ -12,7 +12,7 @@ cd osrm-backend
 
 #### Исходные коды
 
- Исходные коды проекта OSRM расположены здесь [releases page](https://github.com/Project-OSRM/osrm-backend/releases). Пример:
+Исходные коды проекта OSRM расположены здесь [releases page](https://github.com/Project-OSRM/osrm-backend/releases). Пример:
 ```
 wget https://github.com/Project-OSRM/osrm-backend/archive/vX.Y.Z.tar.gz
 tar -xzf vX.Y.Z.tar.gz
@@ -113,7 +113,7 @@ I just managed to build OSRM successfully on Debian Squeeze compiling boost-1.53
 
 ### ОС Debian Jessie
 
-Перед устанвокой проект аустановите следующие пакеты:
+Перед установкой проекта установите следующие пакеты:
 
     sudo apt-get install git g++ cmake libboost-dev libboost-filesystem-dev libboost-thread-dev \
     libboost-system-dev libboost-regex-dev libstxxl-dev libxml2-dev libsparsehash-dev libbz2-dev \
