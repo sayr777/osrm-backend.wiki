@@ -7,7 +7,7 @@ Open Source Routing Machine строит кратчайшие маршруты �
 * Проекты [[использующие OSRM|Websites-and-projects-using-OSRM]].
 * Посмотрите эти ресурсы [all wiki pages](https://github.com/DennisOSRM/Project-OSRM/wiki/_pages).
 
-Посмотрите развернутую систему [online demo](http://map.project-osrm.org/). Для вопросов используйте списки рассылки [mailing list](http://lists.openstreetmap.org/listinfo/osrm-talk).
+Посмотрите развернутый [демо сервер](http://map.project-osrm.org/). Для вопросов используйте списки рассылки [mailing list](http://lists.openstreetmap.org/listinfo/osrm-talk).
 
 1. Установка и конфигурация
  * [[Сборка|Сборка OSRM]]
