@@ -2,10 +2,8 @@
 
 Open Source Routing Machine строит кратчайшие маршруты по графам дорог. Этот продукт был разработан и адаптирован для работы  с картографическими данными из проекта OpenStreetMap.
 
-* [[Основные инструкции|Running-OSRM]] to get the toolchain up and running.
-* Документация [[server API|Server-API-v5,-current]].
-* Проекты [[использующие OSRM|Websites-and-projects-using-OSRM]].
-* Посмотрите эти ресурсы [all wiki pages](https://github.com/DennisOSRM/Project-OSRM/wiki/_pages).
+* Описание [[API сервера|Server-API-v5,-current]].
+
 
 Посмотрите развернутый [демо сервер](http://map.project-osrm.org/). Для вопросов используйте списки рассылки [mailing list](http://lists.openstreetmap.org/listinfo/osrm-talk).
 
@@ -27,8 +25,8 @@ Open Source Routing Machine строит кратчайшие маршруты �
   * Internals
     * [[Graph representation|Graph-representation]]
     * [[Quick start to Code|Quick-start-to-Code]]
-5. Development
+5. Разработка
  * [[Основные принципы|Coding-Standards]]
- * [[Cucumber test suite|Cucumber-Test-Suite]]
- * [[Debugging routing errors|Debugging]]
- * [[Code Review|Code-Review]]
+ * [[Пакеты тестов|Cucumber-Test-Suite]]
+ * [[Сообщения об ошибках|Debugging]]
+ * [[Комментарии в коде|Code-Review]]
