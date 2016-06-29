@@ -51,6 +51,7 @@ CMake имеет несколько необязательных парамет�
 `yum install gcc-c++ libxml2-devel stxxl-devel boost-devel bzip2-devel cmake`
 
 Перед установкой проекта на ОС Fedora 15 Вы должны сперва установить следующие пакеты:
+
 `yum install gcc-c++ libxml2-devel stxxl-devel boost-devel boost-regex bzip2-devel libzip-devel`
 
 Перед установкой проекта на ОС Fedora 20 Вы должны сперва установить следующие пакеты:
