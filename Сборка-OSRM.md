@@ -37,23 +37,22 @@ CMake имеет несколько необязательных парамет�
 `-DENABLE_JSON_LOGGING=1` - компиляция в режиме расширенной отладки с сообщениями JSON. Необходимо для разработчиков.
 
 ### Особенности установки на дистрибутивы Red Hat Enterprise Linux, Fedora, или CentOS
-Смотри [эти](https://github.com/Project-OSRM/osrm-backend/issues/437) вопросы о CentOS/RHEL 6 compiler versions.
+Смотри [эти](https://github.com/Project-OSRM/osrm-backend/issues/437) требования к версии компилятора  для CentOS/RHEL.
 
-Смотри [эти](https://github.com/Project-OSRM/osrm-backend/issues/1942) issue about Fedora and Lua 5.3.
+Смотри [эти](https://github.com/Project-OSRM/osrm-backend/issues/1942) требования к ОС Fedora и Lua 5.3.
 
-Смотри [эти](https://github.com/Project-OSRM/osrm-backend/wiki/Bulding-OSRM-backend-on-CentOS-6) page to install osrm-backend on Centos 6.
+Смотри [эти](https://github.com/Project-OSRM/osrm-backend/wiki/Bulding-OSRM-backend-on-CentOS-6) эту информацию об особенностях установки osrm-backend на Centos 6.
 
-If compiling on Red Hat Enterprise Linux, Fedora, or CentOS then you will need to enable the EPEL repositories in order to satisfy dependencies.
+Для установки проекта на ОС Red Hat Enterprise Linux, Fedora или CentOS вы должны подключить EPEL репозитарии, для того чтобы удовлетворить зависимости.
 
-To compile on Fedora 14 you will need to first install at least the following dependencies:
+Перед установкой проекта на ОС Fedora 14 Вы должны сперва установить следующие пакеты:
 
 `yum install gcc-c++ libxml2-devel stxxl-devel boost-devel bzip2-devel cmake`
 
-To compile on Fedora 15 you will need to first install the following dependencies:
-
+Перед установкой проекта на ОС Fedora 15 Вы должны сперва установить следующие пакеты:
 `yum install gcc-c++ libxml2-devel stxxl-devel boost-devel boost-regex bzip2-devel libzip-devel`
 
-To compile on Fedora 20 you will need to first install the following dependencies:
+Перед установкой проекта на ОС Fedora 20 Вы должны сперва установить следующие пакеты:
 
 `sudo yum install git cmake gcc-c++`
 
@@ -64,8 +63,7 @@ sudo yum install libxml2-devel boost-devel boost-regex bzip2-devel \
      luabind.x86_64 luabind-devel.x86_64 expat expat-devel tbb tbb-devel
 ```
 
-Finally, follow the installation of Project-OSRM:
-
+В заключении выполните установку Project-OSRM:
 ```
 git clone https://github.com/DennisOSRM/Project-OSRM.git
 mkdir –p Project-OSRM/build
@@ -74,13 +72,14 @@ cmake ..
 make
 sudo make install
 ```
-To compile on Cent OS 6 / RHEL 6 you will need to first install the following dependencies:
+Перед установкой проекта на ОС Cent OS 6 / RHEL 6  Вы сперва должны установить следующие пакеты:
 
 `yum install gcc-c++ libxml2-devel boost-devel bzip2-devel cmake`
 
-stxxl-devel is not available in the repositories for these distributions a the time of writing, and must be obtained separately. It needs to be manually downloaded, extracted and installed on your system (clear instructions can be found in the stxxl documentation). You then need to specify the location of your stxxl installation when you use cmake using the `-DSTXXL_LIBRARY=/somewhere/libstxxl.a` flag (see above).
+Библиотека stxxl-devel не доступна в репозитариях этих дитсрибутивов (на момент написания страницы) и должна быть установлена отдельно. Описание процесса установки Вы  можете найти в отдельной документации. 
+После установки Вы должны прописать путь до места размещения данной библиотеки когда Вы используете cmake в таком виде `-DSTXXL_LIBRARY=/somewhere/libstxxl.a`.
 
-OSRM cannot be compiled on RHEL 5 / CentOS 5 without manually compiling a recent version of libboost.
+проект OSRM не может быть скопилирован на ОС RHEL 5 / CentOS 5 без ручной замены библиотеки libboost на последнюю версию.
 
 ### Debian Squeeze
 
@@ -88,14 +87,12 @@ Debian Squeeze ships with boost 1.42 but 1.44+ is required by OSRM.
 
 I just managed to build OSRM successfully on Debian Squeeze compiling boost-1.53 myself first.
 
-Use g++ >= 4.8 (support for GCC 4.7 was dropped with OSRM release v4.4.0)
+Используйте версию g++ >= 4.8.
+Вы должны в cmake указать вручную путь до boost:
+` -DBOOST_ROOT=/home/miguel/boost/boost-1.53/lib/`
 
-Your need to specify your boost location for cmake, e.g.:
-
-       -DBOOST_ROOT=/home/miguel/boost/boost-1.53/lib/
-
-In order to run the binaries I specify the LD_LIBRARY_PATH.
-Example:
+Перед установкой проекта отредактируйте глобальную переменную LD_LIBRARY_PATH.
+Пример:
 
         LD_LIBRARY_PATH=/home/miguel/boost/boost-1.53/lib/ ./osrm-extract  ~/data/osm/germany.osm
 
