@@ -1,25 +1,25 @@
-### General build instructions from source
+### Общие инструкции по сборке из исходных кодов
 
-OSRM source is available via git or source archives, and is built with CMake.
+OSRM проект доступен через Git. Для сборки используется CMake.
 
-#### Git
-To download from Git, run the following commands:
+#### Установка через Git
+Для загрузки с Git используйте следующие команды:
 ```
 git clone https://github.com/Project-OSRM/osrm-backend.git
 cd osrm-backend
 ```
-If you would like to build a specific release (optional), you can list the release tags with `git tag -l` and then checkout a specific tag using `git checkout tags/<tag_name>`.
+Если Вы желаете собрать специфичный релиз (необязательно), получите список всех тегов командой  `git tag -l` и затем просмотрите описание тега с помощью команды `git checkout tags/<tag_name>`.
 
-#### Source Release
+#### Исходные коды
 
-OSRM can be built from the source archives available on the [releases page](https://github.com/Project-OSRM/osrm-backend/releases). Example:
+ Исходные коды проекта OSRM расположены здесь [releases page](https://github.com/Project-OSRM/osrm-backend/releases). Пример:
 ```
 wget https://github.com/Project-OSRM/osrm-backend/archive/vX.Y.Z.tar.gz
 tar -xzf vX.Y.Z.tar.gz
 cd osrm-backend-X.Y.Z
 ```
 
-#### Building
+#### Сборка проекта
 ```
 mkdir -p build
 cd build
@@ -28,16 +28,16 @@ cmake --build .
 sudo cmake --build . --target install
 ```
 
-CMake accepts several optional parameters. 
+CMake имеет несоклько необязательных параметров. 
 
-`-DCMAKE_BUILD_TYPE=Debug` to compile in debug mode. Only needed for development.
+`-DCMAKE_BUILD_TYPE=Debug` - компиляция в режиме отладки. Необходимо для разработчиков.
 
-`-DBUILD_TOOLS=1` to compile any further tools. Usually not needed.
+`-DBUILD_TOOLS=1` компиляция любыми дополнительными инструментами. Как правило не требуется.
 
-`-DENABLE_JSON_LOGGING=1` to add extensive debug logging to JSON responses. Only needed for development.
+`-DENABLE_JSON_LOGGING=1` компиляция в режиме расширенной отладки с сообщениями JSON. Необходимо для разработчиков.
 
-### Red Hat Enterprise Linux, Fedora, or CentOS
-See [this](https://github.com/Project-OSRM/osrm-backend/issues/437) issue about CentOS/RHEL 6 compiler versions.
+### Особенности установки на дистрибутивы Red Hat Enterprise Linux, Fedora, или CentOS
+Смотри [this](https://github.com/Project-OSRM/osrm-backend/issues/437) вопросы о CentOS/RHEL 6 compiler versions.
 
 See [this](https://github.com/Project-OSRM/osrm-backend/issues/1942) issue about Fedora and Lua 5.3.
 
