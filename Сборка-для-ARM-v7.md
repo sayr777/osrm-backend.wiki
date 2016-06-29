@@ -1,4 +1,4 @@
-# Building for ARMv7
+# Сборка для ARM v7
 Tested with [05dc415](//github.com/Project-OSRM/osrm-backend/commit/05dc415aba16848157e028a467ccb46b6de54b46), gcc-5.3.0-arm-v7 and boost 1.60
 
 ### Toolchain file
