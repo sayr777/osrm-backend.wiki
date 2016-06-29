@@ -26,6 +26,6 @@ Open Source Routing Machine строит кратчайшие маршруты �
     * [[Структура файлов|Quick-start-to-Code]]
 5. Разработка
  * [[Основные принципы|Coding-Standards]]
- * [[Пакеты тестов|Cucumber-Test-Suite]]
+ * [[Тестирование|Cucumber-Test-Suite]]
  * [[Сообщения об ошибках|Debugging]]
  * [[Комментарии в коде|Code-Review]]
