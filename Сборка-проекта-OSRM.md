@@ -13,7 +13,7 @@ cd osrm-backend
 #### Установка из исходных кодов
 Исходные коды проекта OSRM расположены [здесь](https://github.com/Project-OSRM/osrm-backend/releases). 
 
-Для загрузки исходных кодов выполните следующие команды:
+Для загрузки исходных кодов выполните следующие команды (X.Y.Z замените на версию последнего релиза):
 ```
 wget https://github.com/Project-OSRM/osrm-backend/archive/vX.Y.Z.tar.gz
 tar -xzf vX.Y.Z.tar.gz
