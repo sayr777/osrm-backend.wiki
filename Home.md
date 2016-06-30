@@ -7,7 +7,7 @@ Open Source Routing Machine строит кратчайшие маршруты �
 1. Установка и конфигурация
  * [[Сборка проекта|Сборка проекта OSRM]]
  * [[Запуск проекта|Running-OSRM]]
- * [[Установка в облако Amazon EC2|Building-and-Running-OSRM-on-EC2]]
+ * [[Сборка и запуск на Amazon EC2|Building-and-Running-OSRM-on-EC2]]
  * [[Конфигурация и использование общей памяти|Configuring-and-using-Shared-Memory]]
  * [[Интеграция растровых данных сторонних производителей|Integrating third party raster data]]
 2. Публичный демо сервер
